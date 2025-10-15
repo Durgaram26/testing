@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-hlo dr villaindi
-=======
-hlo dr villainsda
->>>>>>> update
+
+hlo dr villaindfd
